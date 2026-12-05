@@ -1,0 +1,147 @@
+{
+  "buildFiles": [
+    "/root/workspace/FGL-Shell/app/src/main/jni/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/usr/bin/ninja",
+      "-C",
+      "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/usr/bin/ninja",
+    "-C",
+    "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "androidnsbypass::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "androidnsbypass",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libandroidnsbypass.so",
+      "runtimeFiles": []
+    },
+    "awt_headless::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "awt_headless",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libawt_headless.so",
+      "runtimeFiles": []
+    },
+    "awt_xawt::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "awt_xawt",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libawt_xawt.so",
+      "runtimeFiles": [
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libawt_headless.so"
+      ]
+    },
+    "fcl::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "fcl",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libfcl.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/libs/android.arm64-v8a/libbytehook.so"
+      ]
+    },
+    "flite::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "flite",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libflite.so",
+      "runtimeFiles": []
+    },
+    "fliteWrapper::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "fliteWrapper",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libfliteWrapper.so",
+      "runtimeFiles": [
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libflite.so"
+      ]
+    },
+    "flite_cmu_us_kal16::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "flite_cmu_us_kal16",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libflite_cmu_us_kal16.so",
+      "runtimeFiles": []
+    },
+    "glxshim::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "glxshim",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libglxshim.so",
+      "runtimeFiles": [
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libpojavexec.so"
+      ]
+    },
+    "jsound::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "jsound",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libjsound.so",
+      "runtimeFiles": []
+    },
+    "linkerhook::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "linkerhook",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/liblinkerhook.so",
+      "runtimeFiles": [
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libandroidnsbypass.so"
+      ]
+    },
+    "pojavexec::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "pojavexec",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libpojavexec.so",
+      "runtimeFiles": [
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libfcl.so",
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libandroidnsbypass.so",
+        "/root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/libs/android.arm64-v8a/libbytehook.so"
+      ]
+    },
+    "pojavexec_awt::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "pojavexec_awt",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libpojavexec_awt.so",
+      "runtimeFiles": []
+    },
+    "vkshim::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "vkshim",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libvkshim.so",
+      "runtimeFiles": []
+    },
+    "vulkan_check::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "vulkan_check",
+      "output": "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libvulkan_check.so",
+      "runtimeFiles": [
+        "/root/workspace/FGL-Shell/app/build/intermediates/cxx/RelWithDebInfo/6v302r71/obj/arm64-v8a/libandroidnsbypass.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="FglTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fgl_window</item>
+        <item name="android:colorPrimary">@color/fgl_primary</item>
+        <item name="android:colorAccent">@color/fgl_primary</item>
+        <item name="android:statusBarColor">@color/fgl_window</item>
+        <item name="android:navigationBarColor">@color/fgl_window</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <style name="FglCard">
+        <item name="android:background">@drawable/fgl_card_bg</item>
+    </style>
+    <style name="FglButton">
+        <item name="android:background">@drawable/fgl_btn_bg</item>
+        <item name="android:textColor">@color/fgl_on_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:padding">10dp</item>
+    </style>
+
+    <!-- 弹窗专用 Material3 主题：复用 App 的青蓝色板，避免跟着壁纸乱变 -->
+    <style name="FglMaterialDialog" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/fgl_primary</item>
+        <item name="colorOnPrimary">@color/fgl_on_primary</item>
+        <item name="colorPrimaryContainer">@color/fgl_surface_bright</item>
+        <item name="colorOnPrimaryContainer">@color/fgl_on_surface</item>
+        <item name="colorSecondary">@color/fgl_secondary</item>
+        <item name="colorSurface">@color/fgl_surface</item>
+        <item name="colorOnSurface">@color/fgl_on_surface</item>
+        <item name="colorSurfaceVariant">@color/fgl_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/fgl_on_surface_variant</item>
+        <item name="colorOutline">@color/fgl_surface_variant</item>
+        <item name="colorError">@color/fgl_error</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <!-- 弹窗外窗：透明 + 浮动 + 蒙层，卡片自己画背景 -->
+    <style name="FglDialogWindow" parent="android:Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:windowMinWidthMajor">78%</item>
+        <item name="android:windowMinWidthMinor">78%</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+    </style>
+</resources>

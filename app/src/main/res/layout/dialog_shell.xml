@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  弹窗外壳：Material 卡片（28dp 圆角）+ 可选背景层 + 内容容器。
+  背景三种模式由 FglDialog 运行时控制：
+    solid  → 卡面纯色（主题 colorSurface）
+    blur   → 系统背景模糊 + 半透明卡面
+    custom → 用户图片铺底 + 暗色蒙层
+-->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/dlgCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="28dp"
+    app:cardElevation="10dp"
+    app:strokeWidth="0dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/dlgBgImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:contentDescription="wallpaper" />
+
+        <View
+            android:id="@+id/dlgBgScrim"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#CC0A1830"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/dlgContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="22dp"
+            android:paddingBottom="18dp" />
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>

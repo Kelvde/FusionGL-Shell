@@ -1,0 +1,177 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "fcl",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "androidnsbypass::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-androidnsbypass-Debug-7c410ca64e4913c33cde.json",
+					"name" : "androidnsbypass",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "awt_headless::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-awt_headless-Debug-22ed491365b22e2f1262.json",
+					"name" : "awt_headless",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "awt_xawt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-awt_xawt-Debug-1cc1ecf8cae310548951.json",
+					"name" : "awt_xawt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fcl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fcl-Debug-e958eb267a513ec76013.json",
+					"name" : "fcl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "flite::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-flite-Debug-ac5e0171858806f7f0f7.json",
+					"name" : "flite",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fliteWrapper::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fliteWrapper-Debug-02b4920a5fad8cae6d94.json",
+					"name" : "fliteWrapper",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "flite_cmu_us_kal16::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-flite_cmu_us_kal16-Debug-f7976e6a69d09110ce4a.json",
+					"name" : "flite_cmu_us_kal16",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "glxshim::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-glxshim-Debug-e708f0cb0caf04011a6b.json",
+					"name" : "glxshim",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "jsound::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-jsound-Debug-057ea46a3ec16f6e43ae.json",
+					"name" : "jsound",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkerhook::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkerhook-Debug-01ac4cc15697489c8237.json",
+					"name" : "linkerhook",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pojavexec::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pojavexec-Debug-7ddce4bf624bc183490e.json",
+					"name" : "pojavexec",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pojavexec_awt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pojavexec_awt-Debug-877c74008db7cae24c88.json",
+					"name" : "pojavexec_awt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vkshim::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vkshim-Debug-38aa9d1cd872b07dbf7d.json",
+					"name" : "vkshim",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vulkan_check::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vulkan_check-Debug-290db34e3ceb0bb839a1.json",
+					"name" : "vulkan_check",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/root/workspace/FGL-Shell/app/.cxx/Debug/48311i3y/arm64-v8a",
+		"source" : "/root/workspace/FGL-Shell/app/src/main/jni"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

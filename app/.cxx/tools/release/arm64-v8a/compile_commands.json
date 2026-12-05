@@ -1,0 +1,290 @@
+[
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dandroidnsbypass_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -O2 -g -DNDEBUG -std=gnu++17 -fPIC -o CMakeFiles/androidnsbypass.dir/androidnsbypass/android_linker_ns.cpp.o -c /root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/android_linker_ns.cpp",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/android_linker_ns.cpp",
+  "output": "CMakeFiles/androidnsbypass.dir/androidnsbypass/android_linker_ns.cpp.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dandroidnsbypass_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/androidnsbypass.dir/androidnsbypass/elf_soname_patcher.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/elf_soname_patcher.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/elf_soname_patcher.c",
+  "output": "CMakeFiles/androidnsbypass.dir/androidnsbypass/elf_soname_patcher.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dandroidnsbypass_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/androidnsbypass.dir/androidnsbypass/nsbypass.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/nsbypass.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/nsbypass.c",
+  "output": "CMakeFiles/androidnsbypass.dir/androidnsbypass/nsbypass.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dandroidnsbypass_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/androidnsbypass.dir/androidnsbypass/nsbypass_dlfcn.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/nsbypass_dlfcn.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/nsbypass_dlfcn.c",
+  "output": "CMakeFiles/androidnsbypass.dir/androidnsbypass/nsbypass_dlfcn.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dandroidnsbypass_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/androidnsbypass.dir/androidnsbypass/utils.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/utils.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/utils.c",
+  "output": "CMakeFiles/androidnsbypass.dir/androidnsbypass/utils.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dfcl_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/fcl/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/fcl.dir/fcl/fcl_loader.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/fcl/fcl_loader.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/fcl/fcl_loader.c",
+  "output": "CMakeFiles/fcl.dir/fcl/fcl_loader.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dlinkerhook_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/linkerhook.dir/driver_helper/internal_android_dlopen_hook/driver/hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/driver_helper/internal_android_dlopen_hook/driver/hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/driver_helper/internal_android_dlopen_hook/driver/hook.c",
+  "output": "CMakeFiles/linkerhook.dir/driver_helper/internal_android_dlopen_hook/driver/hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dawt_headless_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/awt_headless.dir/awt_headless/placeholder.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/awt_headless/placeholder.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/awt_headless/placeholder.c",
+  "output": "CMakeFiles/awt_headless.dir/awt_headless/placeholder.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dawt_xawt_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/awt_xawt -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/awt_xawt.dir/awt_xawt/xawt_fake.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/awt_xawt/xawt_fake.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/awt_xawt/xawt_fake.c",
+  "output": "CMakeFiles/awt_xawt.dir/awt_xawt/xawt_fake.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_awt_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec_awt.dir/awt_bridge.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/awt_bridge.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/awt_bridge.c",
+  "output": "CMakeFiles/pojavexec_awt.dir/awt_bridge.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/egl_bridge.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/egl_bridge.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/egl_bridge.c",
+  "output": "CMakeFiles/pojavexec.dir/egl_bridge.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/ctxbridges/loader_dlopen.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/loader_dlopen.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/loader_dlopen.c",
+  "output": "CMakeFiles/pojavexec.dir/ctxbridges/loader_dlopen.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/ctxbridges/gl_bridge.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/gl_bridge.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/gl_bridge.c",
+  "output": "CMakeFiles/pojavexec.dir/ctxbridges/gl_bridge.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/ctxbridges/osm_bridge.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/osm_bridge.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/osm_bridge.c",
+  "output": "CMakeFiles/pojavexec.dir/ctxbridges/osm_bridge.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/ctxbridges/egl_loader.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/egl_loader.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/egl_loader.c",
+  "output": "CMakeFiles/pojavexec.dir/ctxbridges/egl_loader.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/ctxbridges/osmesa_loader.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/osmesa_loader.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/osmesa_loader.c",
+  "output": "CMakeFiles/pojavexec.dir/ctxbridges/osmesa_loader.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/ctxbridges/swap_interval_no_egl.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/swap_interval_no_egl.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges/swap_interval_no_egl.c",
+  "output": "CMakeFiles/pojavexec.dir/ctxbridges/swap_interval_no_egl.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/environ/environ.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/environ/environ.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/environ/environ.c",
+  "output": "CMakeFiles/pojavexec.dir/environ/environ.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/input_bridge_v3.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/input_bridge_v3.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/input_bridge_v3.c",
+  "output": "CMakeFiles/pojavexec.dir/input_bridge_v3.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/virgl/virgl.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/virgl/virgl.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/virgl/virgl.c",
+  "output": "CMakeFiles/pojavexec.dir/virgl/virgl.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/jre_launcher.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jre_launcher.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jre_launcher.c",
+  "output": "CMakeFiles/pojavexec.dir/jre_launcher.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/utils.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/utils.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/utils.c",
+  "output": "CMakeFiles/pojavexec.dir/utils.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/jvm_hooks/java_exec_hooks.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jvm_hooks/java_exec_hooks.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jvm_hooks/java_exec_hooks.c",
+  "output": "CMakeFiles/pojavexec.dir/jvm_hooks/java_exec_hooks.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/jvm_hooks/emui_iterator_fix_hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jvm_hooks/emui_iterator_fix_hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jvm_hooks/emui_iterator_fix_hook.c",
+  "output": "CMakeFiles/pojavexec.dir/jvm_hooks/emui_iterator_fix_hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/jvm_hooks/lwjgl_dlopen_hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jvm_hooks/lwjgl_dlopen_hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jvm_hooks/lwjgl_dlopen_hook.c",
+  "output": "CMakeFiles/pojavexec.dir/jvm_hooks/lwjgl_dlopen_hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/native_hooks/exit_hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/native_hooks/exit_hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/native_hooks/exit_hook.c",
+  "output": "CMakeFiles/pojavexec.dir/native_hooks/exit_hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/native_hooks/chmod_hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/native_hooks/chmod_hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/native_hooks/chmod_hook.c",
+  "output": "CMakeFiles/pojavexec.dir/native_hooks/chmod_hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/native_hooks/sdl_hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/native_hooks/sdl_hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/native_hooks/sdl_hook.c",
+  "output": "CMakeFiles/pojavexec.dir/native_hooks/sdl_hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dpojavexec_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/ctxbridges -I/root/workspace/FGL-Shell/app/src/main/jni/environ -I/root/workspace/FGL-Shell/app/src/main/jni/virgl -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -isystem /root/.gradle/caches/9.5.0/transforms/00123637aa81da2d3197aa9468a3f591/transformed/bytehook-1.0.10/prefab/modules/bytehook/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/pojavexec.dir/native_hooks/sdl_dlopen_hook.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/native_hooks/sdl_dlopen_hook.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/native_hooks/sdl_dlopen_hook.c",
+  "output": "CMakeFiles/pojavexec.dir/native_hooks/sdl_dlopen_hook.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dvulkan_check_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/androidnsbypass/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/vulkan_check.dir/vulkan_check/vulkan_checker.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/vulkan_check/vulkan_checker.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/vulkan_check/vulkan_checker.c",
+  "output": "CMakeFiles/vulkan_check.dir/vulkan_check/vulkan_checker.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dvkshim_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/vkshim.dir/driver_helper/vkshim/vkshim.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/driver_helper/vkshim/vkshim.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/driver_helper/vkshim/vkshim.c",
+  "output": "CMakeFiles/vkshim.dir/driver_helper/vkshim/vkshim.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dglxshim_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/glxshim.dir/driver_helper/glxshim/glxshim.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/driver_helper/glxshim/glxshim.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/driver_helper/glxshim/glxshim.c",
+  "output": "CMakeFiles/glxshim.dir/driver_helper/glxshim/glxshim.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/Utilities.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/Utilities.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/Utilities.c",
+  "output": "CMakeFiles/jsound.dir/jsound/Utilities.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/Platform.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/Platform.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/Platform.c",
+  "output": "CMakeFiles/jsound.dir/jsound/Platform.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/DirectAudioDevice.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/DirectAudioDevice.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/DirectAudioDevice.c",
+  "output": "CMakeFiles/jsound.dir/jsound/DirectAudioDevice.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/DirectAudioDeviceProvider.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/DirectAudioDeviceProvider.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/DirectAudioDeviceProvider.c",
+  "output": "CMakeFiles/jsound.dir/jsound/DirectAudioDeviceProvider.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/PortMixer.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/PortMixer.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/PortMixer.c",
+  "output": "CMakeFiles/jsound.dir/jsound/PortMixer.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/PortMixerProvider.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/PortMixerProvider.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/PortMixerProvider.c",
+  "output": "CMakeFiles/jsound.dir/jsound/PortMixerProvider.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/MidiOutDevice.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiOutDevice.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiOutDevice.c",
+  "output": "CMakeFiles/jsound.dir/jsound/MidiOutDevice.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/MidiOutDeviceProvider.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiOutDeviceProvider.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiOutDeviceProvider.c",
+  "output": "CMakeFiles/jsound.dir/jsound/MidiOutDeviceProvider.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/MidiInDevice.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiInDevice.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiInDevice.c",
+  "output": "CMakeFiles/jsound.dir/jsound/MidiInDevice.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/MidiInDeviceProvider.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiInDeviceProvider.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/MidiInDeviceProvider.c",
+  "output": "CMakeFiles/jsound.dir/jsound/MidiInDeviceProvider.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/PlatformMidi.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/PlatformMidi.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/PlatformMidi.c",
+  "output": "CMakeFiles/jsound.dir/jsound/PlatformMidi.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/jsound_openal.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/jsound_openal.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/jsound_openal.c",
+  "output": "CMakeFiles/jsound.dir/jsound/jsound_openal.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DUSE_DAUDIO=TRUE -DUSE_PLATFORM_MIDI_IN=FALSE -DUSE_PLATFORM_MIDI_OUT=FALSE -DUSE_PORTS=FALSE -DX_PLATFORM=X_LINUX -D_LITTLE_ENDIAN -Djsound_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -I/root/workspace/FGL-Shell/app/src/main/jni/jsound -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/jsound.dir/jsound/jdk8_compat.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/jsound/jdk8_compat.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/jsound/jdk8_compat.c",
+  "output": "CMakeFiles/jsound.dir/jsound/jdk8_compat.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dflite_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/flite.dir/flite/flite_bridge.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/flite/flite_bridge.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/flite/flite_bridge.c",
+  "output": "CMakeFiles/flite.dir/flite/flite_bridge.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -DfliteWrapper_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/fliteWrapper.dir/flite/flite_wrapper.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/flite/flite_wrapper.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/flite/flite_wrapper.c",
+  "output": "CMakeFiles/fliteWrapper.dir/flite/flite_wrapper.c.o"
+},
+{
+  "directory": "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+  "command": "/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android26 --sysroot=/root/workspace/mgl/sdk/ndk/27.3.13750724/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCUSTOM_VKDRIVER_POSSIBLE -Dflite_cmu_us_kal16_EXPORTS -I/root/workspace/FGL-Shell/app/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O2 -g -DNDEBUG -std=gnu11 -fPIC -o CMakeFiles/flite_cmu_us_kal16.dir/flite/flite_cmu_us_kal16.c.o -c /root/workspace/FGL-Shell/app/src/main/jni/flite/flite_cmu_us_kal16.c",
+  "file": "/root/workspace/FGL-Shell/app/src/main/jni/flite/flite_cmu_us_kal16.c",
+  "output": "CMakeFiles/flite_cmu_us_kal16.dir/flite/flite_cmu_us_kal16.c.o"
+}
+]

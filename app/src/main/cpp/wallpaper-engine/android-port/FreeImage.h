@@ -1,0 +1,44 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// android-port/FreeImage.h — Android 无 FreeImage；FIF 格式枚举占位。
+#pragma once
+
+#define FIF_UNKNOWN 0
+#define FIF_BMP 1
+#define FIF_ICO 2
+#define FIF_JPEG 3
+#define FIF_JNG 4
+#define FIF_KOALA 5
+#define FIF_LBM 6
+#define FIF_IFF 7
+#define FIF_MNG 8
+#define FIF_PBM 9
+#define FIF_PBMRAW 10
+#define FIF_PCD 11
+#define FIF_PCX 12
+#define FIF_PGM 13
+#define FIF_PGMRAW 14
+#define FIF_PNG 15
+#define FIF_PPM 16
+#define FIF_PPMRAW 17
+#define FIF_RAS 18
+#define FIF_TARGA 19
+#define FIF_TIFF 20
+#define FIF_WBMP 21
+#define FIF_PSD 22
+#define FIF_CUT 23
+#define FIF_XBM 24
+#define FIF_XPM 25
+#define FIF_DDS 26
+#define FIF_GIF 27
+#define FIF_HDR 28
+#define FIF_FAXG3 29
+#define FIF_SGI 30
+#define FIF_EXR 31
+#define FIF_J2K 32
+#define FIF_JP2 33
+#define FIF_PFM 34
+#define FIF_PICT 35
+#define FIF_RAW 36
+#define FIF_WEBP 37
+#define FIF_JXR 38
+#define FIF_MP4 39

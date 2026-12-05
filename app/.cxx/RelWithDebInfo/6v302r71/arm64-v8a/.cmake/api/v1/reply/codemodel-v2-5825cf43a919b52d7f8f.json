@@ -1,0 +1,177 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "fcl",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "androidnsbypass::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-androidnsbypass-RelWithDebInfo-98ea47e638a45d1f572b.json",
+					"name" : "androidnsbypass",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "awt_headless::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-awt_headless-RelWithDebInfo-b17fd3b3ab05a29754fd.json",
+					"name" : "awt_headless",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "awt_xawt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-awt_xawt-RelWithDebInfo-4d64db9487c8824de6e0.json",
+					"name" : "awt_xawt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fcl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fcl-RelWithDebInfo-07159fc3a0b121c8c5ab.json",
+					"name" : "fcl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "flite::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-flite-RelWithDebInfo-8919748fb2507244c03c.json",
+					"name" : "flite",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fliteWrapper::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fliteWrapper-RelWithDebInfo-daf439ef1bc9e89a02d3.json",
+					"name" : "fliteWrapper",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "flite_cmu_us_kal16::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-flite_cmu_us_kal16-RelWithDebInfo-92a07e38f355a71189ca.json",
+					"name" : "flite_cmu_us_kal16",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "glxshim::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-glxshim-RelWithDebInfo-68ec9eb8a4825c91b7df.json",
+					"name" : "glxshim",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "jsound::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-jsound-RelWithDebInfo-7e9fc0166f0e3b2d0ba5.json",
+					"name" : "jsound",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linkerhook::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linkerhook-RelWithDebInfo-e46a6ca301beb5a107d5.json",
+					"name" : "linkerhook",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pojavexec::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pojavexec-RelWithDebInfo-96daae4190ecfe68b029.json",
+					"name" : "pojavexec",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pojavexec_awt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pojavexec_awt-RelWithDebInfo-ca3adb31495bfa36dec2.json",
+					"name" : "pojavexec_awt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vkshim::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vkshim-RelWithDebInfo-5a7aa325a391b6d427f3.json",
+					"name" : "vkshim",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vulkan_check::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vulkan_check-RelWithDebInfo-320d068af7cc07b2edaf.json",
+					"name" : "vulkan_check",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/root/workspace/FGL-Shell/app/.cxx/RelWithDebInfo/6v302r71/arm64-v8a",
+		"source" : "/root/workspace/FGL-Shell/app/src/main/jni"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
