@@ -79,6 +79,7 @@ class LauncherActivity : Activity() {
     private var rootFrame: FrameLayout? = null
     private var wallpaperKind: String = ""   // "scene" / "video" / ""
     private var wpQuality: Int = 1           // 0=性能 1=普通 2=高质
+    private val REQ_WP_ASSETS = 9101         // 选择 Wallpaper Engine 资源目录
     private var netTab = 0                   // 联机页标签：0=Terracotta 1=虚拟局域网
     // 下载页状态
     private var dlCat = 2                    // 0=游戏 1=整合包 2=模组 3=资源包 4=光影
@@ -419,6 +420,11 @@ class LauncherActivity : Activity() {
                     val ok = entryCount != "0" && !entryCount.startsWith("ERROR")
                     if (ok && File(rawDir, "scene.json").isFile) {
                         try {
+                            // 开源版不内置 WE 资源：先确认用户手机上有没有正版资源，
+                            // 没有就提示去设置里指定，避免直接黑屏。
+                            if (runCatching { WpAssets.resolve(this) }.getOrNull() == null) {
+                                toast("未找到 Wallpaper Engine 资源，场景壁纸无法渲染\n请到 设置 → 动态壁纸 → WE 资源目录 指定")
+                            }
                             val nv = WpNativeView(this, rawDir)
                             frame.addView(nv, FrameLayout.LayoutParams(
                                 ViewGroup.LayoutParams.MATCH_PARENT,
@@ -554,6 +560,22 @@ class LauncherActivity : Activity() {
                 FglDialog.save(FglDialog.MODE_CUSTOM, p)
                 toast("已设置为自定义背景")
             }
+            return
+        }
+        if (requestCode == REQ_WP_ASSETS) {
+            val u = data?.data ?: return
+            toast("正在导入 Wallpaper Engine 资源…")
+            Thread {
+                val result = runCatching { WpAssets.importFromTreeUri(this, u) }.getOrNull()
+                runOnUiThread {
+                    if (result != null) {
+                        toast("资源已就绪，可以渲染场景壁纸了")
+                        recreate()
+                    } else {
+                        toast("导入失败：目录里没找到 shaders / materials / effects")
+                    }
+                }
+            }.start()
             return
         }
         if (requestCode != REQ_WP) return
@@ -3742,6 +3764,93 @@ class LauncherActivity : Activity() {
         null
     }.getOrNull()
 
+    /**
+     * Wallpaper Engine 资源目录设置。
+     *
+     * 开源版不分发 WE 官方资源，靠用户自己拥有的正版资源。
+     * 这里提供：自动扫描结果、手动选目录、重新扫描、清除。
+     */
+    private fun showWpAssetsDialog() {
+        val d = FglDialog.create(this)
+        d.title("Wallpaper Engine 资源")
+        val cur = runCatching { WpAssets.resolve(this) }.getOrNull()
+        if (cur != null) {
+            d.body("当前使用：\n${cur.absolutePath}")
+            val n = runCatching { cur.listFiles()?.size ?: 0 }.getOrDefault(0)
+            d.body("包含 $n 个条目（shaders / materials / effects 等）")
+        } else {
+            d.body("未找到 Wallpaper Engine 资源目录。")
+            d.body(
+                "场景壁纸需要 Wallpaper Engine 官方的着色器与材质。\n" +
+                    "本项目不附带这些资源，请从你自己购买的正版 Wallpaper Engine 中获取：\n" +
+                    "电脑安装目录 → resources → assets\n" +
+                    "把 assets 里的内容复制到手机（如 /sdcard/WallpaperEngine/assets），\n" +
+                    "或点下面的「选择目录」直接指定。"
+            )
+        }
+
+        val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        fun mkBtn(text: String, onTap: () -> Unit) {
+            box.addView(TextView(this).apply {
+                this.text = text
+                textSize = 14f
+                gravity = Gravity.CENTER
+                setTextColor(Color.parseColor(C_TEXT))
+                background = rounded("#1A2A40", 12, 200)
+                setPadding(dp(12), dp(10), dp(12), dp(10))
+                setOnClickListener { onTap() }
+            }, LinearLayout.LayoutParams(MATCH_PARENT_LP, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                setMargins(0, dp(6), 0, 0)
+            })
+        }
+        mkBtn("选择目录") {
+            d.dialog.dismiss()
+            pickWpAssetsDir()
+        }
+        mkBtn("重新自动扫描") {
+            d.dialog.dismiss()
+            val found = runCatching { WpAssets.scanCandidates() }.getOrNull()
+            if (found == null) {
+                toast("没扫到，请手动选择目录")
+            } else {
+                val ok = runCatching { WpAssets.importFrom(this, found) }.getOrNull()
+                toast(if (ok != null) "已导入：${found.absolutePath}" else "导入失败")
+            }
+            showTabIfSettings()
+        }
+        if (cur != null) {
+            mkBtn("清除已导入资源") {
+                d.dialog.dismiss()
+                runCatching { WpAssets.clear(this) }
+                toast("已清除")
+                showTabIfSettings()
+            }
+        }
+        d.custom(box)
+        d.buttons("知道了", {}, null, null)
+        d.show()
+    }
+
+    private val MATCH_PARENT_LP = ViewGroup.LayoutParams.MATCH_PARENT
+
+    /** 用系统目录选择器挑 WE assets 目录 */
+    private fun pickWpAssetsDir() {
+        runCatching {
+            val intent = android.content.Intent(android.content.Intent.ACTION_OPEN_DOCUMENT_TREE).apply {
+                addFlags(
+                    android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION or
+                        android.content.Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION
+                )
+            }
+            @Suppress("DEPRECATION")
+            startActivityForResult(intent, REQ_WP_ASSETS)
+        }.onFailure { toast("打不开选择器: ${it.message}") }
+    }
+
+    private fun showTabIfSettings() {
+        runCatching { showTab(4) }
+    }
+
     /** 切换壁纸质量档位：持久化 + 立即应用到渲染器 + 刷新界面 */
     private fun setWpQuality(q: Int) {
         wpQuality = q.coerceIn(0, 2)
@@ -4433,6 +4542,18 @@ class LauncherActivity : Activity() {
                 setMargins(0, dp(2), 0, dp(4))
             })
         }
+        // Wallpaper Engine 资源目录：开源版不内置资源，靠他自己手机里的正版
+        addDivider(wpCard)
+        val assetsDir = runCatching { WpAssets.resolve(this) }.getOrNull()
+        settingRow(
+            wpCard, "WE 资源目录",
+            when {
+                assetsDir != null -> "已就绪（${assetsDir.listFiles()?.size ?: 0} 项）"
+                else -> "未找到，点击选择"
+            },
+            if (assetsDir != null) C_TEAL_LIGHT else "#E0A030"
+        ) { showWpAssetsDialog() }
+
         addCard(left, wpCard, 12, 12)
 
         // 清理白名单：放在壁纸下面（同属"全局外观/行为"区）

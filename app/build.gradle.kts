@@ -7,8 +7,8 @@ android {
         minSdk = 26
         targetSdk = 34
         // 版本规则（用户定）：从 0.0.1 起，每版 +1；全部目标达标后为 0.1.0
-        versionCode = 607
-        versionName = "0.9.250"
+        versionCode = 608
+        versionName = "0.9.251"
     }
     buildTypes {
         debug { isMinifyEnabled = false }

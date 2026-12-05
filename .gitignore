@@ -37,3 +37,4 @@ app/src/main/assets/wpe-assets/
 *.iml
 .vscode/
 .DS_Store
+*.bak

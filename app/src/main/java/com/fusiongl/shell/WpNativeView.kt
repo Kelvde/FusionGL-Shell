@@ -45,7 +45,15 @@ class WpNativeView(
     private fun createEngine() {
         if (handle != 0L || createFailed) return
         handle = try {
-            val assetsDir = WpAssets.ensureExtracted(context)
+            // 资源目录优先用用户手机上已有的 Wallpaper Engine 正版资源
+            // （开源版不内置，避免分发第三方版权资源）
+            val assetsDir = WpAssets.resolve(context)
+            if (assetsDir == null) {
+                log("未找到 Wallpaper Engine 资源目录，场景壁纸无法渲染")
+                handle = 0L
+                return
+            }
+            log("assetsDir=${assetsDir.absolutePath}")
             WpNative.wpCreate(cacheDir.absolutePath, assetsDir.absolutePath, holder.surface)
         } catch (e: Throwable) {
             log("wpCreate 异常: ${e.message}")
